@@ -42,8 +42,8 @@
 * to be able receive and send messages to my chat instantly
 
 ## AWS Implementation
-### As a logged in user, I can...
-* upload attachments via direct messages and channels
+### As a logged in user, I want...
+* to upload attachments via direct messages and channels
 
 ## Search Bar
 ### As a logged in user, I can...
