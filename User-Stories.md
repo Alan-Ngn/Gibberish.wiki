@@ -36,6 +36,15 @@
 
 ***
 
+## Workspace
+### As an admin user, I can...
+* create new workspaces
+* add users to my workspaces
+* edit my workspaces
+* delete my workspaces
+
+***
+
 # Bonus Features
 ## Websockets
 ### As a logged in user, I want...
