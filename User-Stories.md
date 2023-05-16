@@ -1,0 +1,49 @@
+# MVP Features
+## Sign up, log in, log out, and user/admin logins
+###  As an unregistered user, I can...
+* sign up via a sign up form with error validations
+> * choose to be an admin/user on sign up
+* not see beyond the sign up/splash page
+* log in after signing up and will be redirected to home page
+* log out after signing up/logged in, which will redirect me to the splash page
+***
+
+## Direct Messages
+### As a logged in user, I want...
+* to see all my direct messages
+* to be able to send messages with people in my workspace
+* to be able to edit my messages
+* to be able to delete my messages
+
+***
+
+## Channels
+### As a logged in admin user, I want...
+* to be able to create channels with multiple people in my workspace
+* to be able to delete channels
+### As a logged in user, I want...
+* to be able to see all channels I am a part of
+* to be able to create messages in my channel
+* to be able to edit my messages
+* to be able to delete my messages
+
+***
+
+# Bonus Features
+
+## Search Bar
+### As a logged in user, I can...
+* search for other users
+
+## Emoji
+### As a logged in user, I can...
+* see all emojis
+* add emojis to messages
+### As an Admin user, I can...
+* create new emojis
+* edit emojis
+* delete emojis
+ 
+## AWS Implementation
+### As a logged in user, I can...
+* upload attachments via direct messages and channels
