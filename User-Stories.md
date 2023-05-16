@@ -5,7 +5,7 @@
 > * choose to be an admin/user on sign up
 * not see beyond the sign up/splash page
 * log in after signing up and will be redirected to home page
-* log out after signing up/logged in and be redirect me to the splash page
+* log out after signing up/logged in and be redirected to the splash page
 
 ***
 
