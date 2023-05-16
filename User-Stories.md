@@ -6,26 +6,31 @@
 * not see beyond the sign up/splash page
 * log in after signing up and will be redirected to home page
 * log out after signing up/logged in, which will redirect me to the splash page
-***
-
-## Direct Messages
-### As a logged in user, I want...
-* to see all my direct messages
-* to be able to send messages with people in my workspace
-* to be able to edit my messages
-* to be able to delete my messages
 
 ***
 
 ## Channels
 ### As a logged in admin user, I want...
-* to be able to create channels with multiple people in my workspace
-* to be able to delete channels
+* to be able to **create** channels with multiple people in my workspace
+* to be able to **delete** channels
+* to be able to **edit** channels
 ### As a logged in user, I want...
 * to be able to see all channels I am a part of
-* to be able to create messages in my channel
-* to be able to edit my messages
-* to be able to delete my messages
+
+***
+
+## Direct Messages
+### As a logged in user, I want...
+* to see all my direct messages
+* to be able to create a direct message with another user in the workspace
+* to be able to delete my direct messages
+
+## Messages
+### As a logged in user, I want...
+* to be able to see all messages in the channel/direct message that I'm a part of
+* to be able to **create** messages in my channel/direct message
+* to be able to **edit** my messages in my channel/direct message
+* to be able to **delete** my messages in my channel/direct message
 
 ***
 
