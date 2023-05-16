@@ -39,7 +39,7 @@
 # Bonus Features
 ## Websockets
 ### As a logged in user, I want...
-* to be able receive and send images to my chat instantly
+* to be able receive and send messages to my chat instantly
 
 ## AWS Implementation
 ### As a logged in user, I can...
