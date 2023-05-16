@@ -19,12 +19,6 @@
 
 ***
 
-## Direct Messages
-### As a logged in user, I want...
-* to see all my direct messages
-* to be able to create a direct message with another user in the workspace
-* to be able to delete my direct messages
-
 ## Messages
 ### As a logged in user, I want...
 * to be able to see all messages in the channel/direct message that I'm a part of
@@ -34,7 +28,22 @@
 
 ***
 
+## Direct Messages
+### As a logged in user, I want...
+* to see all my direct messages
+* to be able to create a direct message with another user in the workspace
+* to be able to delete my direct messages
+
+***
+
 # Bonus Features
+## Websockets
+### As a logged in user, I want...
+* to be able receive and send images to my chat instantly
+
+## AWS Implementation
+### As a logged in user, I can...
+* upload attachments via direct messages and channels
 
 ## Search Bar
 ### As a logged in user, I can...
@@ -49,6 +58,3 @@
 * edit emojis
 * delete emojis
  
-## AWS Implementation
-### As a logged in user, I can...
-* upload attachments via direct messages and channels
