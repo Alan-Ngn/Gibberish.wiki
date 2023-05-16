@@ -1,68 +1,70 @@
 # MVP Features
 ## Sign up, log in, log out, and user/admin logins
-###  As an unregistered user, I can...
+###  Users will...
 * sign up via a sign up form with error validations
 * choose to be an admin/user on sign up
-* not see beyond the sign up/splash page
-* log in after signing up and will be redirected to home page
-* log out after signing up/logged in and be redirected to the splash page
+* not see beyond the sign up/splash page prior to logging in
+* be redirected to home page after signing up/logging in
+* be redirected to the login page after logging out
 
 ***
 
 ## Channels
-### As a logged in admin user, I want...
-* to be able to **create** channels with multiple people in my workspace
-* to be able to **delete** channels
-* to be able to **edit** channels
-### As a logged in user, I want...
-* to be able to see all channels I am a part of
+### Admin users can...
+* create channels with multiple people
+* delete channels
+* edit channels
+### Users can...
+* see all channels they are associated with
 
 ***
 
 ## Messages
-### As a logged in user, I want...
-* to be able to see all messages in the channel/direct message that I'm a part of
-* to be able to **create** messages in my channel/direct message
-* to be able to **edit** my messages in my channel/direct message
-* to be able to **delete** my messages in my channel/direct message
+### Users can...
+* see all messages in the channels/direct messages that they are associated with
+* create messages in their associated channels/direct messages
+* edit any of their messages
+* delete any of their messages
 
 ***
 
 ## Direct Messages
-### As a logged in user, I want...
-* to see all my direct messages
-* to be able to create a direct message with another user in the workspace
-* to be able to delete my direct messages
+### Users can...
+* see all their direct messages
+* create a direct message with another member
+* delete any of their direct messages
 
 ***
 
 ## Workspace
-### As an admin user, I can...
+### Admin users can...
 * create new workspaces
-* add users to my workspaces
-* edit my workspaces
-* delete my workspaces
+* add users to their workspaces
+* edit their workspaces
+* delete their workspaces
 
 ***
 
 # Bonus Features
 ## Websockets
-### As a logged in user, I want...
-* to be able receive and send messages to my chat instantly
+### Users will...
+* be able to receive and send messages in their chat instantly
 
 ## AWS Implementation
-### As a logged in user, I want...
-* to upload attachments via direct messages and channels
+### Users can...
+* upload attachments via direct messages and channels
 
 ## Search Bar
-### As a logged in user, I can...
+### Users can...
 * search for other users
 
 ## Emoji
-### As a logged in user, I can...
+### Users can...
 * see all emojis
 * add emojis to messages
-### As an Admin user, I can...
+* edit their posted emojis
+* delete their posted emojis
+### Admin users can...
 * create new emojis
 * edit emojis
 * delete emojis
