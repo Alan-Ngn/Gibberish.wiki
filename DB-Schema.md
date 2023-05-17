@@ -1,1 +1,1 @@
-![Slack Clone DB Schema](https://github.com/Alan-Ngn/Gibberish/assets/118578374/8ad47c9a-0f9c-4750-abbc-d6b053f5526a)
+![Slack Clone DB Schema (1)](https://github.com/Alan-Ngn/Gibberish/assets/118578374/014329c6-9e22-4137-a2f9-160fcc7fb918)
